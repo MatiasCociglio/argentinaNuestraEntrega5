@@ -184,6 +184,10 @@
     list-style-type: none;
 }
 
+.bootsCard {
+    background: linear-gradient(90deg, var(--color-secundario) 35%, var(--color-acento) 100%);
+
+}
 
 /* Grid */
 
