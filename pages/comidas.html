@@ -11,16 +11,35 @@
 </head>
 
 <body class="body">
-    <header class="header">
-        <img class="imagenLogo" src="../img/logoRepublicaArgentina.jpg" alt="logo de la pagina web Argentina Nuestra">
-        <nav>
-            <ul class="headerUl">
-                <li><a class="enlace" href="../index.html">Inicio</a></li>
-                <li><a class="enlace" href="./turismo.html">Turismo</a></li>
-                <li><a class="enlace" href="#">Comidas Tipicas</a></li>
-                <li><a class="enlace" href="./historia.html">Historia</a></li>
-                <li><a class="enlace" href="./florayfauna.html">Flora y Fauna</a></li>
-            </ul>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <img src="../img/logoRepublicaArgentina.jpg" class="imagenLogo"
+                    alt="logo de la pagina web Argentina Nuestra">
+                <button class="navbar-toggler boton" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav enlace">
+                        <li class="nav-item">
+                            <a class="nav-link enlace" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link enlace" href="./turismo.html">Turismo</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link enlace" aria-current="page" href="#">Comidas Tipicas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link enlace" href="./historia.html">Historia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link enlace" href="./florayfauna.html">Flora y Fauna</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
     <main class="layoutGrid">
@@ -108,14 +127,15 @@
     <footer class="footer">
         <p class="p">&copy; Matias Juan Cociglio</p>
         <div>
-            <a class="enlace" href="https://www.instagram.com/Argentina/" target="_blank"><img
+            <a class="enlace" href="https://www.instagram.com/Argentina/" target="_blank"><img class="enlaceRedes"
                     src="../img/instagram.png" alt="Logo de Instagram que redirecciona a su direccion"></a>
             <a class="enlace" href="https://www.facebook.com/groups/descubreargentina" target="_blank"><img
-                    src="../img/facebook.png" alt="Logo de Facebook que redirecciona a su direccion"></a>
-            <a class="enlace" href="https://www.tiktok.com/@.argentina.._" target="_blank"><img src="../img/tiktok.png"
-                    alt="Logo de TikTok que redirecciona a su direccion"></a>
+                    class="enlaceRedes" src="../img/facebook.png"
+                    alt="Logo de Facebook que redirecciona a su direccion"></a>
+            <a class="enlace" href="https://www.tiktok.com/@.argentina.._" target="_blank"><img class="enlaceRedes"
+                    src="../img/tiktok.png" alt="Logo de TikTok que redirecciona a su direccion"></a>
             <a class="enlace" href="https://x.com/Argentina/status/2105096493510307966" target="_blank"><img
-                    src="../img/x.png" alt="Logo de x que redirecciona a su sitio"></a>
+                    class="enlaceRedes" src="../img/x.png" alt="Logo de x que redirecciona a su sitio"></a>
         </div>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
