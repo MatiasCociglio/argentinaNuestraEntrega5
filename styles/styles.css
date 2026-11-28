@@ -186,7 +186,8 @@
 
 .bootsCard {
     background: linear-gradient(90deg, var(--color-secundario) 35%, var(--color-acento) 100%);
-
+    width: 19rem;
+    margin: auto;
 }
 
 /* Grid */
@@ -203,6 +204,19 @@
     gap: 0.3rem;
 }
 
+.layoutGridBootstrap {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.2fr 0.5fr 0.085fr 0.3fr 3.4fr;
+    grid-template-areas:
+        "seccion1"
+        "seccion2"
+        "carousel"
+        "card"
+        "seccion3";
+    gap: 0.3rem;
+}
+
 .seccion1 {
     grid-area: seccion1;
 }
@@ -215,10 +229,18 @@
     grid-area: seccion3;
 }
 
+.gridCarousel {
+    grid-area: carousel;
+}
+
+.gridCard {
+    grid-area: card;
+}
+
 .contenedorGrid {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 0.1fr repeat(4, 1fr);
+    grid-template-rows: 0.1fr 0.7fr 0.6fr 0.5fr 0.5fr;
     grid-template-areas:
         "fila1"
         "celda1"
@@ -249,7 +271,6 @@
 .gridCelda4 {
     grid-area: celda4;
 }
-
 
 
 /* Footer */
@@ -298,12 +319,28 @@
         width: 18rem;
     }
 
+    .bootsCard {
+        width: 20.5rem;
+    }
+
     .layoutGrid {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         grid-template-rows: 0.2fr 2fr;
         grid-template-areas:
             "seccion1 seccion2 seccion2"
+            "seccion3 seccion3 seccion3";
+        gap: 1rem;
+    }
+
+    .layoutGridBootstrap {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 0.2fr 0.1fr 0.1fr 2fr;
+        grid-template-areas:
+            "seccion1 seccion2 seccion2"
+            "carousel carousel carousel"
+            "card card card"
             "seccion3 seccion3 seccion3";
         gap: 1rem;
     }
@@ -329,6 +366,22 @@
 
 
 @media (min-width: 1024px) {
+
+    .bootsCard {
+        width: 22rem;
+    }
+
+
+    .layoutGridBootstrap {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 0.2fr 0.1fr 2fr;
+        grid-template-areas:
+            "seccion1 seccion2 seccion2"
+            "carousel carousel card"
+            "seccion3 seccion3 seccion3";
+        gap: 1rem;
+    }
 
     .contenedorGrid {
         display: grid;
