@@ -1,0 +1,316 @@
+/* Tipografia de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* Estilos Generales */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Paleta de Colores */
+:root {
+    --color-principal: #000000;
+    --color-secundario: #ffffff;
+    --color-acento: #add8e6;
+}
+
+
+
+.body {
+    font-family: "Roboto", sans-serif;
+    color: var(--color-principal);
+    background: linear-gradient(90deg, var(--color-secundario) 35%, var(--color-acento) 100%);
+}
+
+
+/* Titulos */
+.h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+.h2 {
+    font-weight: 628;
+    font-size: 2.25rem;
+}
+
+.h3 {
+    font-weight: 586;
+    font-size: 2rem;
+}
+
+.h4 {
+    font-weight: 544;
+    font-size: 1.75rem;
+}
+
+.h5 {
+    font-weight: 502;
+    font-size: 1.5rem;
+}
+
+.h6 {
+    font-weight: 460;
+    font-size: 1.25rem;
+}
+
+/* Parrafos */
+.p {
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+/* Enlaces */
+.enlace {
+    color: var(--color-principal);
+}
+
+/* Header */
+
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.headerUl {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    list-style-type: none;
+}
+
+.imagenLogo {
+    width: 19rem;
+}
+
+/* Main */
+
+
+.section {
+    padding: 20px;
+    margin-bottom: 0.3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.article {
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.video {
+    width: 16rem;
+}
+
+.videoGrande {
+    width: 16rem;
+}
+
+.imagen {
+    width: 15rem;
+}
+
+.imagenComidas {
+    width: 15rem;
+}
+
+.figure {
+    margin-bottom: 0.9rem;
+}
+
+
+.mainUl {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+    list-style-type: none;
+}
+
+
+/* Grid */
+
+
+.layoutGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.2fr 0.5fr 1.5fr;
+    grid-template-areas:
+        "seccion1"
+        "seccion2"
+        "seccion3";
+    gap: 0.3rem;
+}
+
+.seccion1 {
+    grid-area: seccion1;
+}
+
+.seccion2 {
+    grid-area: seccion2;
+}
+
+.seccion3 {
+    grid-area: seccion3;
+}
+
+.contenedorGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.1fr repeat(4, 1fr);
+    grid-template-areas:
+        "fila1"
+        "celda1"
+        "celda2"
+        "celda3"
+        "celda4";
+    gap: 0.4rem;
+    padding: 20px;
+}
+
+.gridFila1 {
+    grid-area: fila1;
+}
+
+
+.gridCelda1 {
+    grid-area: celda1;
+}
+
+.gridCelda2 {
+    grid-area: celda2;
+}
+
+.gridCelda3 {
+    grid-area: celda3;
+}
+
+.gridCelda4 {
+    grid-area: celda4;
+}
+
+
+
+/* Footer */
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+
+/* Responsividad */
+@media (min-width: 768px) {
+
+    .headerUl {
+        gap: 1rem;
+    }
+
+    .imagenLogo {
+        width: 27rem;
+    }
+
+    .mainUl {
+        gap: 1.5rem;
+    }
+
+    .article {
+        padding: 20px;
+    }
+
+    .figure {
+        margin-bottom: 0;
+        padding: 20px;
+    }
+
+    .imagen {
+        width: 42rem;
+    }
+
+    .video {
+        padding: 20px;
+        width: 31rem;
+    }
+
+    .videoGrande {
+        padding: 20px;
+        width: 18rem;
+    }
+
+    .layoutGrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 0.2fr 2fr;
+        grid-template-areas:
+            "seccion1 seccion2 seccion2"
+            "seccion3 seccion3 seccion3";
+        gap: 1rem;
+    }
+
+    .contenedorGrid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 0.3fr repeat(2, 1fr);
+        grid-template-areas:
+            "fila1 fila1"
+            "celda1 celda2"
+            "celda3 celda4";
+        gap: 1rem;
+        padding: 20px;
+        margin-bottom: 0.3rem;
+    }
+
+
+    .footer {
+        gap: 1.5rem;
+    }
+}
+
+
+@media (min-width: 1024px) {
+
+    .header {
+        flex-direction: row;
+    }
+
+
+    .headerUl {
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .contenedorGrid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 0.05fr 1fr;
+        grid-template-areas:
+            "fila1 fila1 fila1 fila1"
+            "celda1 celda2 celda3 celda4";
+        gap: 1rem;
+    }
+
+    .footer {
+        flex-direction: row;
+        gap: 1rem;
+    }
+}
