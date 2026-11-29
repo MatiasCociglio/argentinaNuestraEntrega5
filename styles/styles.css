@@ -88,11 +88,7 @@
 
 /* Boton */
 .boton {
-    transition: color 0.5s ease-out;
-}
-
-.boton:visited {
-    background-color: var(--color-visited);
+    transition: background-color 0.5s ease-out;
 }
 
 .boton:focus,
@@ -107,7 +103,7 @@
 
 /* Enlaces Redes */
 .enlaceRedes {
-    transition: color 0.5s ease-out;
+    transition: background-color 0.5s ease-out;
     border-radius: 20rem;
 }
 
